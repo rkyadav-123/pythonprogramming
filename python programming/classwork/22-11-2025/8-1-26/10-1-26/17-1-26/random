@@ -1,0 +1,14 @@
+import random
+luckey= random.randint(1,50)
+print ("*******welcome to gess the number*******")
+while true:
+    num=int(input("Enter a numbeer betwween"))
+    if(n>50):
+      print("invalid number ")
+    break
+ elif(num==luckey)
+    print("you r win")
+ elif(n<luckey): 
+    print("number is greatest!!")
+ else(n>luckey):
+    print("number is smallest")

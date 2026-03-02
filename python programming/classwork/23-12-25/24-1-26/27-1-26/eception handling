@@ -1,0 +1,54 @@
+try :
+
+ n1 = (input("Enter a number 1 :"))
+ n2 = (input("Enter a number 2 :"))
+ print("add:" n1+n2)
+
+except ValueError as e:
+   print(e)
+
+else:
+  print ("Try executed")
+
+finally:
+  print("Finally executed")
+
+
+
+
+try 
+   n1 = (input("Enter a number 1 :"))
+ n2 = (input("Enter a number 2 :"))
+
+   print("division",n1/n2)
+
+except ValueErroras e:
+  print(e)
+
+
+
+except ZeroDivisionError as e :
+   print(e)
+
+try: 
+    l = [34,45,34,34,23,]
+    n = int(input("Enter index"))
+
+    print("Index value is", l[n])
+
+    except ValueError as e;
+      print(e)
+    
+except IndexError as e:
+   print(e)
+
+
+try:
+   l = [52,12,45,65,45]
+   n = int(input("Enter index"))
+    print("Index value is ", l[n])
+
+   except Exception as e;
+print("Invalid Input")   
+         
+

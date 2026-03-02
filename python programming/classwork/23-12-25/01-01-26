@@ -1,0 +1,17 @@
+l= [56, 24, 16, 12, 56, 24]
+uni = []
+dup = []
+for i in l
+if i not in uni:
+    uni.append(i)
+print(uni )
+print(dup)
+
+
+l=[64,27,32,61,43,28]
+
+l.short()
+print(l)
+
+
+
